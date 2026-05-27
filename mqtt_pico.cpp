@@ -9,7 +9,6 @@
 #include "bsp/board.h"
 
 #define END_MQTT "34.243.217.54"
-
 #define WIFI_SSID  "livialc"
 #define WIFI_SENHA "livia1234@"
 #define WIFI_AUTH  CYW43_AUTH_WPA2_AES_PSK
@@ -19,7 +18,6 @@
 
 #define TOPICO_TEMPERATURA "/" NOME "/" RA "/temperatura"
 #define TOPICO_LED         "/" NOME "/" RA "/led"
-
 #define ADC_CANAL_TEMPERATURA 4
 
 struct mqtt_connect_client_info_t info_cliente =
